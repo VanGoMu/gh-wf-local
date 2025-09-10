@@ -1,0 +1,15 @@
+name: Fun Script Workflow
+
+on:
+  workflow_dispatch:
+
+jobs:
+  fun_script:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Make fun script executable
+        run: chmod +x fun-script.sh
+      - name: Run fun script
+        run: ./fun-script.sh
