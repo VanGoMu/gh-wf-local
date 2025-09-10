@@ -13,3 +13,7 @@ jobs:
         run: chmod +x fun-script.sh
       - name: Run fun script
         run: ./fun-script.sh
+  
+  call_reusable_workflow:
+    needs: fun_script
+    uses: ./.github/workflows/reusable-workflow.yml

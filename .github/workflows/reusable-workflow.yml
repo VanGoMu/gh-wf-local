@@ -1,0 +1,15 @@
+name: Reusable Fun Workflow
+
+on:
+  workflow_call:  # Esto lo hace reutilizable
+
+jobs:
+  another_fun_script:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Make another script executable
+        run: chmod +x another-fun-script.sh
+      - name: Run another fun script
+        run: ./another-fun-script.sh
